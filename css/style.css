@@ -1,0 +1,311 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+html {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+/* Imagem Logo Header */
+#logo {
+    background-image: url('../imagens/banners/unifecaf_header22.jpg');
+    background-size: cover;
+    background-position: center;
+    min-height: 30vh;
+    min-width: 30vh;
+}
+
+@media (min-width: 768px) {
+    #logo {
+        min-height: 70vh;
+    }
+}
+
+/* barra de Menu*/
+nav {
+    width: 100%;
+    background-color: rgba(49, 169, 104);
+    color: rgb(255, 255, 255);
+    min-height: 5vh;
+    align-content: center;
+}
+
+@media (min-width: 550px) {
+    nav {
+        background-color: rgba(49, 169, 104, 0.5);
+    }
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: end;
+}
+
+header nav ul li {
+    font-style: bold;
+    text-align: center;
+    padding-left: 2%;
+    padding-right: 2%;
+    font-size: 0.8rem;
+}
+
+@media (min-width: 550px) {
+    header nav ul li {
+        font-size: 1rem;
+    }
+}
+
+header nav ul li:hover {
+    background-color: rgba(0, 0, 231, 0.3);
+}
+
+/* Seção Sobre */
+#section-sobre {
+    background-color: rgba(49, 169, 104, 1);
+    padding-bottom: 1vh;
+    color: white
+}
+
+h2 {
+    padding-top: 5vh;
+    padding-bottom: 5vh;
+}
+
+#sobre-linha1 {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin: 3vw;
+    justify-content: center;
+}
+
+@media (min-width: 550px) {
+    #sobre-linha1 {
+        flex-wrap: nowrap;
+    }
+}
+
+/* Imagem da seção Sobre */
+#sobre-imagem-linha1 {
+    background-image: url('../imagens/biblioteca_imagens/bilbioteca_unifecaf.webp');
+    background-size: cover;
+    background-position: center;
+    height: 30vh;
+    min-width: 30vh;
+    background-color: rgba(0, 0, 0, 0.5);
+    margin-right: 1rem;
+    margin-left: 1rem;
+}
+
+#sobre-linha2 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 5vw;
+    justify-content: center;
+}
+
+/*seção sobre imagens*/
+.sobre-imagens {
+    background-size: cover;
+    background-position: center;
+    height: 30vh;
+    min-width: 30vh;
+}
+
+#sobre-imagem1 {
+    background-image: url('../imagens/biblioteca_imagens/biblioteca-imagem1.jpeg');
+}
+#sobre-imagem2 {
+    background-image: url('../imagens/biblioteca_imagens/biblioteca-imagem2.webp');
+}
+
+#sobre-imagem3 {
+    background-image: url('../imagens/biblioteca_imagens/biblioteca-imagem3.png');
+}
+
+#sobre-imagem4 {
+    background-image: url('../imagens/biblioteca_imagens/biblioteca-imagem4.jpg');
+}
+
+/*Banner*/
+#banner1 {
+    background-repeat: no-repeat;
+    background-image: url("../imagens/banners/unifecaf_banner1.webp");
+    background-size: contain;
+    background-position: center;
+    width: 100%;
+    height: 20vh;
+}
+
+/* Seção Nossos Livros */
+#section-nossos-livros {
+    padding: 5%;
+    background-color: rgb(49, 169, 104);
+}
+
+#section-nossos-livros h2 {
+    color: white;
+    margin-bottom: 5%;
+}
+
+#cards-livros {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    max-width: 100vw;
+    gap: 0.1rem;
+    flex-wrap: wrap;
+}
+
+.cards {
+    background-color: rgba(19, 94, 162, 0.5);
+    max-width: 30vh;
+    text-align: center;
+}
+
+@media (min-width: 550px) {
+    .cards {
+        max-width: 55vh;
+    }
+}
+
+.cards h3 {
+    height: 6rem;
+    align-content: center;
+}
+
+@media (min-width: 550px) {
+    .cards h3 {
+        height: 5rem;
+    }
+}
+
+.cards p {
+    height: 7.5rem;
+    padding: 0.5rem;
+    font-size: 0.8rem;
+}
+
+@media (min-width: 550px) {
+    .cards p {
+        height: 3.5rem;
+        padding: 0.2rem;
+    }
+}
+
+.cards button {
+    padding: 4%;
+    background-color: rgb(49, 169, 104);
+    border: none;
+    border-radius: 10px;
+    margin-bottom: 5%;
+    color: white;
+    font-style: bold;
+}
+
+@media (min-width: 550px) {
+    .cards button {
+        padding: 2%;
+    }
+}
+
+.fotos-livros {
+    background-size: cover;
+    background-position: center;
+    min-height: 30vh;
+    margin-left: 5vw;
+    margin-right: 5vw;
+}
+
+@media (min-width: 550px) {
+    .fotos-livros {
+        min-height: 50vh;
+        margin-left: 3.5vw;
+        margin-right: 3.5vw;
+    }
+}
+
+#foto-livro1 {
+    background-image: url('../imagens/livros/livro1-imagem.jpg');
+}
+
+#foto-livro2 {
+    background-image: url('../imagens/livros/livro2-imagem.jpg');
+}
+
+#foto-livro3 {
+    background-image: url('../imagens/livros/livro3-imagem.jpg');
+}
+#foto-livro4 {
+    background-image: url('../imagens/livros/livro4-imagem.jpg');
+}
+
+#foto-livro5 {
+    background-image: url('../imagens/livros/livro5-imagem.jpg');
+}
+
+#foto-livro6 {
+    background-image: url('../imagens/livros/livro6-imagem.jpg');
+}
+
+#section-unidades {
+    background-color: rgb(28, 54, 105, 100);
+    padding: 5%;
+    color: white;
+}
+
+.unidades-linhas {
+    display: flex;
+    flex-direction: row;
+}
+
+.unidades-imagens {
+    background-size: cover;
+    background-position: center;
+    height: 30vh;
+    min-width: 30vh;
+    margin-right: 1rem;
+}
+
+#imagem_linha1 {
+    background-image: url('../imagens/biblioteca_imagens/biblioteca-imagem1.jpeg');
+}
+#imagem_linha2 {
+    background-image: url('../imagens/biblioteca_imagens/biblioteca-imagem2.webp');
+}
+#imagem_linha3 {
+    background-image: url('../imagens/biblioteca_imagens/biblioteca-imagem3.png');
+}
+
+footer {
+    background-color: rgb(28, 54, 105, 100);
+    padding-bottom: 10vh;
+    color: white;
+}
+
+#section-contatos {
+    background-color: rgb(49, 169, 104);
+}
+
+#section-contatos p {
+    margin-left: 2rem;
+}
+
+@media (min-width: 550px) {
+    #section-contatos p {
+        margin-left: 3rem;
+    }
+}
+
+#section-contatos h2 {
+    margin-left: 1rem;
+}
